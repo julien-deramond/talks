@@ -1,0 +1,5 @@
+packages:
+  - '.'
+
+overrides:
+  minimatch: ^11.0.8
