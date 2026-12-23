@@ -749,8 +749,8 @@ packages:
   '@shikijs/core@1.29.2':
     resolution: {integrity: sha512-vju0lY9r27jJfOY4Z7+Rt/nIOjzJpZ3y+nYpqtUZInVoXQ/TJZcfGnNOGnKjFdVZb8qexiCuSlZRKcGfhhTTZQ==}
 
-  '@shikijs/core@4.6.1':
-    resolution: {integrity: sha512-uYEPnOiM5pR40dS6J1GpG3iL36M3VW884FTArGwI9rDqo9rYcEVyHhNHxiXVh/z0K3kcUC/m3cBVlQtzGCO/Ig==}
+  '@shikijs/core@4.8.2':
+    resolution: {integrity: sha512-rMESIYZqufQXLjyBv2L+wZyXLmzS7/GEs0+XMCbiVO9jEBSYWWXZ83HZvCMtJPyrDQ0yQgUafBGQQa2//Hd9Rg==}
     engines: {node: '>=20'}
 
   '@shikijs/engine-javascript@1.29.2':
@@ -768,8 +768,8 @@ packages:
   '@shikijs/monaco@1.29.2':
     resolution: {integrity: sha512-VLugI+Hit6rxBr+S//p3qz4EReuMfhSjBYpFtqkg3qvt6KG+MQIzIxuogznsWOcVabyeHN48n/e+Acn6TBxSFg==}
 
-  '@shikijs/primitive@4.6.1':
-    resolution: {integrity: sha512-iOKuil68JfiDNmdbPojpOCv0tuznlJVy2vQJv5RBrREw7mpQIedcvzMLjk+kWoHzIor80Xqq2BEv30QFnhc4fQ==}
+  '@shikijs/primitive@4.8.2':
+    resolution: {integrity: sha512-ZN7mPn4grhOTThKby24l8YcztnZ7WRxTTI3SNTGsdLN6htm6RCy4eA2EstpeMdP785lDNQUCN5AUIl/y6PJUrA==}
     engines: {node: '>=20'}
 
   '@shikijs/themes@1.29.2':
@@ -778,8 +778,8 @@ packages:
   '@shikijs/twoslash@1.29.2':
     resolution: {integrity: sha512-2S04ppAEa477tiaLfGEn1QJWbZUmbk8UoPbAEw4PifsrxkBXtAtOflIZJNtuCwz8ptc/TPxy7CO7gW4Uoi6o/g==}
 
-  '@shikijs/twoslash@4.6.1':
-    resolution: {integrity: sha512-eenETJslGxyMvJptUr8NstPeqXgYU59OgIvVdXrG33H5lqYKiFpaguFLvRSfIS+Uzxz1stLwBTeIx4w18jHFSQ==}
+  '@shikijs/twoslash@4.8.2':
+    resolution: {integrity: sha512-tOEByngl76BFUjyDVDR9cqSyeKx2S/aBoZ6M6i4GtQWmZ1M2X43sjgPvTXYAPGEEmvNsgifDKjf/W6sU49udfA==}
     engines: {node: '>=20'}
     peerDependencies:
       typescript: '>=5.5.0'
@@ -787,8 +787,8 @@ packages:
   '@shikijs/types@1.29.2':
     resolution: {integrity: sha512-VJjK0eIijTZf0QSTODEXCqinjBn0joAHQ+aPSBzrv4O2d/QSbsMw+ZeSRx03kV34Hy7NzUvV/7NqfYGRLrASmw==}
 
-  '@shikijs/types@4.6.1':
-    resolution: {integrity: sha512-0YTw9HSOBrPd+z8JzPr/z5HUWd8MqDDnud3zPtovcjtn+qxdEr03eWNRIN63PFDPZHfWeDEsi1J8r15LuENaPA==}
+  '@shikijs/types@4.8.2':
+    resolution: {integrity: sha512-j1C8J7ZlbQSzjye9hN28dYqO5NZw4D3ri8MQ8GdAThSqpk7Ib1QEKaV6s9LB3RZJfwFGeH4CGnaIWX8pBG90yA==}
     engines: {node: '>=20'}
 
   '@shikijs/vitepress-twoslash@1.29.2':
@@ -1717,8 +1717,8 @@ packages:
     resolution: {integrity: sha512-j6vWzfrGVfyXxge+O0x5sh6cvxAog0a/4Rdd2K36zCMV5eJ+/+tOAngRO8cODMNWbVRdVlmGZQL2YS3yR8bIUA==}
     engines: {node: '>= 0.4'}
 
-  es-toolkit@1.52.0:
-    resolution: {integrity: sha512-XTNEJQh1tY1ZJVcf6ayP/2n4ZPyaHlW2FWs7xvw5ddPuhUVjLD3olQVQS7kf58JbAB48iL0uL/jerTrjtV3lDA==}
+  es-toolkit@1.54.0:
+    resolution: {integrity: sha512-FJGi3boRWj37yPXkjLxSJnz0NZoDrBZbmWFz1EBu4bi57oeiOubUrucPwm4TEF4z5G4RIfD28utqMrXa/evTNQ==}
 
   esbuild@0.25.12:
     resolution: {integrity: sha512-bbPBYYrtZbkt6Os6FiTLCTFxvq4tt3JKall1vRwshA3fdVztsLAatFaZobhkBC8/BrPetoa0oksYoKXoG4ryJg==}
@@ -2746,8 +2746,8 @@ packages:
   twoslash-protocol@0.2.12:
     resolution: {integrity: sha512-5qZLXVYfZ9ABdjqbvPc4RWMr7PrpPaaDSeaYY55vl/w1j6H6kzsWK/urAEIXlzYlyrFmyz1UbwIt+AA0ck+wbg==}
 
-  twoslash-protocol@0.3.9:
-    resolution: {integrity: sha512-9/iwp+CXOnjFMPQuPL5PkuRbZnDoNpBvtJCLs9t8kDYkL3YHujbvnHfZA1i5fApDftVEdBw+T/4F+dH5kIzpYQ==}
+  twoslash-protocol@0.3.10:
+    resolution: {integrity: sha512-kf6RxFndjNn/c6nTsvlb2S/1u9I1CbNaMBdGitxuxuH0eiMxbKXjfr+OTxV5RYtXHfsd3btz03jD7HjqSYarew==}
 
   twoslash-vue@0.2.12:
     resolution: {integrity: sha512-kxH60DLn2QBcN2wjqxgMDkyRgmPXsytv7fJIlsyFMDPSkm1/lMrI/UMrNAshNaRHcI+hv8x3h/WBgcvlb2RNAQ==}
@@ -2759,10 +2759,10 @@ packages:
     peerDependencies:
       typescript: '*'
 
-  twoslash@0.3.9:
-    resolution: {integrity: sha512-rDclk+OtzuTX+tnea7DYLCkqGQ3eP0IyfD+kzUJ7t46X/NzlaxwrhecmEBNuSCuEn3V+n1PhcjUUQQ7gUJzX5Q==}
+  twoslash@0.3.10:
+    resolution: {integrity: sha512-I+aVlvFe9WmiJnO19OIJ//1siPGUaepNZ896J6MfyradFU+BEiKTrdAt3R76w9kMb6M6FYqfGY88toegz/mtog==}
     peerDependencies:
-      typescript: ^5.5.0 || ^6.0.0
+      typescript: ^5.5.0 || ^6.0.0 || ^7.0.0
 
   typescript@5.6.3:
     resolution: {integrity: sha512-hjcS1mhfuyi4WW8IWtjP7brDrG2cuDZukyrYrSauoXGNgx0S7zceP07adYkJycEr56BOUTNPzbInooiN3fn1qw==}
@@ -3645,10 +3645,10 @@ snapshots:
       '@types/hast': 3.0.5
       hast-util-to-html: 9.0.5
 
-  '@shikijs/core@4.6.1':
+  '@shikijs/core@4.8.2':
     dependencies:
-      '@shikijs/primitive': 4.6.1
-      '@shikijs/types': 4.6.1
+      '@shikijs/primitive': 4.8.2
+      '@shikijs/types': 4.8.2
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
       hast-util-to-html: 9.0.7
@@ -3679,9 +3679,9 @@ snapshots:
       '@shikijs/types': 1.29.2
       '@shikijs/vscode-textmate': 10.0.2
 
-  '@shikijs/primitive@4.6.1':
+  '@shikijs/primitive@4.8.2':
     dependencies:
-      '@shikijs/types': 4.6.1
+      '@shikijs/types': 4.8.2
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
@@ -3698,11 +3698,11 @@ snapshots:
       - supports-color
       - typescript
 
-  '@shikijs/twoslash@4.6.1(typescript@5.6.3)':
+  '@shikijs/twoslash@4.8.2(typescript@5.6.3)':
     dependencies:
-      '@shikijs/core': 4.6.1
-      '@shikijs/types': 4.6.1
-      twoslash: 0.3.9(typescript@5.6.3)
+      '@shikijs/core': 4.8.2
+      '@shikijs/types': 4.8.2
+      twoslash: 0.3.10(typescript@5.6.3)
       typescript: 5.6.3
     transitivePeerDependencies:
       - supports-color
@@ -3712,14 +3712,14 @@ snapshots:
       '@shikijs/vscode-textmate': 10.0.2
       '@types/hast': 3.0.5
 
-  '@shikijs/types@4.6.1':
+  '@shikijs/types@4.8.2':
     dependencies:
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
   '@shikijs/vitepress-twoslash@1.29.2(@nuxt/kit@3.21.11)(typescript@5.6.3)':
     dependencies:
-      '@shikijs/twoslash': 4.6.1(typescript@5.6.3)
+      '@shikijs/twoslash': 4.8.2(typescript@5.6.3)
       floating-vue: 5.4.0(@nuxt/kit@3.21.11)(vue@3.5.43(typescript@5.6.3))
       mdast-util-from-markdown: 2.1.0
       mdast-util-gfm: 3.1.0
@@ -5034,7 +5034,7 @@ snapshots:
       has-tostringtag: 1.0.2
       hasown: 2.0.4
 
-  es-toolkit@1.52.0: {}
+  es-toolkit@1.54.0: {}
 
   esbuild@0.25.12:
     optionalDependencies:
@@ -5678,7 +5678,7 @@ snapshots:
       dagre-d3-es: 7.0.14
       dayjs: 1.11.23
       dompurify: 3.5.1
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
       fastdom: 1.0.12
       katex: 0.16.47
       khroma: 2.1.0
@@ -6260,7 +6260,7 @@ snapshots:
 
   twoslash-protocol@0.2.12: {}
 
-  twoslash-protocol@0.3.9: {}
+  twoslash-protocol@0.3.10: {}
 
   twoslash-vue@0.2.12(typescript@5.6.3):
     dependencies:
@@ -6279,10 +6279,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  twoslash@0.3.9(typescript@5.6.3):
+  twoslash@0.3.10(typescript@5.6.3):
     dependencies:
       '@typescript/vfs': 1.6.5(typescript@5.6.3)
-      twoslash-protocol: 0.3.9
+      twoslash-protocol: 0.3.10
       typescript: 5.6.3
     transitivePeerDependencies:
       - supports-color
